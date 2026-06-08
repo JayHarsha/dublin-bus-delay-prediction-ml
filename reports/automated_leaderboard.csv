@@ -1,0 +1,7 @@
+Model,MAE (Seconds),RMSE (Seconds),R-Squared,Tolerance (±60s)
+Baseline - Persistence,107.52,298.38,0.1742,69.76%
+Baseline - Historical Avg,152.53,328.79,-0.0027,53.52%
+Random Forest,95.33,241.52,0.459,65.92%
+LightGBM,92.08,239.95,0.466,70.3%
+LSTM,144.42,254.67,0.3999,46.36%
+GRU,118.54,239.71,0.4683,52.01%
